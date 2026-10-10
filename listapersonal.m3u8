@@ -15,16 +15,16 @@ http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
 http://45.4.3.177:9999/play/a0bf
 #EXTINF:-1 tvg-id="0411" tvg-name="ESPN • Chile" tvg-logo="https://i.imgur.com/8lG0Nb7.png",ESPN HD
 #EXTGRP:DEPORTES
-http://187.102.208.209:8000/play/a04w/index.m3u8
+http://45.166.73.251:4000/play/a03w/index.m3u8
 #EXTINF:-1 tvg-id="0411" tvg-name="ESPN • Chile" tvg-logo="https://i.imgur.com/8lG0Nb7.png",ESPN Colombia
 #EXTGRP:DEPORTES
 http://152.231.29.139:8000/play/a0g3/index.m3u8
-#EXTINF:-1 tvg-id="1411" tvg-name="ESPN • Argentina" tvg-logo="https://i.imgur.com/8lG0Nb7.png",ESPN Argentina (Offline)
+#EXTINF:-1 tvg-id="1411" tvg-name="ESPN • Argentina" tvg-logo="https://i.imgur.com/8lG0Nb7.png",ESPN Peru
 #EXTGRP:DEPORTES
-http://38.252.215.33:8000/play/a011/index.m3u8
-#EXTINF:-1 tvg-id="2411" tvg-name="ESPN • Argentina" tvg-logo="https://i.imgur.com/8lG0Nb7.png",ESPN Sur (Offline)
+http://45.166.73.251:4000/play/a01i/index.m3u8
+#EXTINF:-1 tvg-id="2411" tvg-name="ESPN • Argentina" tvg-logo="https://i.imgur.com/8lG0Nb7.png",ESPN Sur
 #EXTGRP:DEPORTES
-http://217.26.190.76:8888/play/a0ee/index.m3u8
+http://45.166.73.251:4000/play/a020/index.m3u8
 #EXTINF:-1 tvg-id="2412" tvg-name="ESPN 2 • América Latina" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/espn-2-lam.png",ESPN 2
 #EXTGRP:DEPORTES
 http://45.4.3.177:9999/play/a0be
@@ -60,7 +60,7 @@ http://187.102.208.209:8000/play/a04y/index.m3u8
 http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 tvg-id="0401" tvg-name="TNT Sports Premium • Chile" tvg-logo="https://i.imgur.com/L9AUhzg.png",TNT Sports Premium 2 
 #EXTGRP:DEPORTES
-http://187.102.208.209:8000/play/a04n/index.m3u8
+http://45.166.73.251:4000/play/a04o/index.m3u8
 #EXTINF:-1 tvg-id="0401" tvg-name="TNT Sports Premium • Chile" tvg-logo="https://i.imgur.com/L9AUhzg.png",TNT Sports Premium SD
 #EXTGRP:DEPORTES
 http://45.4.3.177:9999/play/a09j
