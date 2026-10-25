@@ -24,19 +24,22 @@ http://152.231.29.139:8000/play/a0g3/index.m3u8
 http://45.166.73.251:4000/play/a01i/index.m3u8
 #EXTINF:-1 tvg-id="2411" tvg-name="ESPN • Argentina" tvg-logo="https://i.imgur.com/8lG0Nb7.png",ESPN Sur
 #EXTGRP:DEPORTES
-http://45.166.73.251:4000/play/a020/index.m3u8
+http://45.5.59.237:8000/play/a02d/index.m3u8
+#EXTINF:-1 tvg-id="2411" tvg-name="ESPN • Argentina" tvg-logo="https://i.imgur.com/8lG0Nb7.png",ESPN ARG
+#EXTGRP:DEPORTES
+http://45.5.59.237:8000/play/a0dt/index.m3u8
 #EXTINF:-1 tvg-id="2412" tvg-name="ESPN 2 • América Latina" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/espn-2-lam.png",ESPN 2
 #EXTGRP:DEPORTES
 http://45.4.3.177:9999/play/a0be
 #EXTINF:-1 tvg-id="2412" tvg-name="ESPN 2 • América Latina" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/espn-2-lam.png",ESPN 2 SD
 #EXTGRP:DEPORTES
-http://187.102.208.209:8000/play/a04o/index.m3u8
+http://45.5.59.237:8000/play/a02a/index.m3u8
 #EXTINF:-1 tvg-id="0412" tvg-name="ESPN 3 • Chile" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/espn-3-ar.png",ESPN 3
 #EXTGRP:DEPORTES
 http://190.61.42.218:9000/play/a061/index.m3u8
-#EXTINF:-1 tvg-id="0412" tvg-name="ESPN 3 • Chile" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/espn-3-ar.png",ESPN 3 MX
+#EXTINF:-1 tvg-id="0412" tvg-name="ESPN 3 • Chile" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/espn-3-ar.png",ESPN 3 HD
 #EXTGRP:DEPORTES
-http://38.49.128.38:8000/play/a0c3/index.m3u8
+http://45.5.59.237:8000/play/a07p/index.m3u8
 #EXTINF:-1 tvg-id="0412" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/espn-4-lam.png",ESPN 4
 #EXTGRP:DEPORTES
 http://190.60.59.67:8000/play/a0gc
@@ -48,20 +51,17 @@ http://38.7.195.44:8000/play/a024
 http://187.102.208.209:8000/play/a03v/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 7" tvg-logo="https://i.imgur.com/y1VRZnE.png",ESPN 7
 #EXTGRP:DEPORTES
-http://187.102.208.209:8000/play/a05a/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 7" tvg-logo="https://i.imgur.com/y1VRZnE.png",ESPN 7 (DSports)
-#EXTGRP:DEPORTES
-http://8.243.126.131:8000/play/a065/index.m3u8
+http://45.5.59.237:8000/play/a0a9/index.m3u8
 #EXTINF:-1 tvg-id="0418" tvg-name="ESPN Premium • Chile" tvg-logo="https://i.imgur.com/glWPW0N.png",ESPN Premium
 #EXTGRP:DEPORTES
-http://187.102.208.209:8000/play/a04y/index.m3u8
+http://45.5.59.237:8000/play/a05g/index.m3u8
 #EXTINF:-1 tvg-id="0401" tvg-name="TNT Sports Premium • Chile" tvg-logo="https://i.imgur.com/L9AUhzg.png",TNT Sports Premium CL HD
 #EXTGRP:DEPORTES
 http://181.78.79.131:8000/play/a0q9
-#EXTINF:-1 tvg-id="0401" tvg-name="TNT Sports Premium • Chile" tvg-logo="https://i.imgur.com/L9AUhzg.png",TNT Sports Premium 2 
+#EXTINF:-1 tvg-id="0401" tvg-name="TNT Sports Premium • Chile" tvg-logo="https://i.imgur.com/L9AUhzg.png",TNT Sports Premium 
 #EXTGRP:DEPORTES
-http://45.166.73.251:4000/play/a04o/index.m3u8
-#EXTINF:-1 tvg-id="0401" tvg-name="TNT Sports Premium • Chile" tvg-logo="https://i.imgur.com/L9AUhzg.png",TNT Sports Premium SD
+http://45.5.59.237:8000/play/a0rb/index.m3u8
+#EXTINF:-1 tvg-id="0401" tvg-name="TNT Sports Premium • Chile" tvg-logo="https://i.imgur.com/L9AUhzg.png",TNT Sports Premium HD
 #EXTGRP:DEPORTES
 http://45.4.3.177:9999/play/a09j
 #EXTINF:-1 tvg-id="0403" tvg-name="TNT Sports • Chile" tvg-logo="https://i.imgur.com/FE7FpCl.png",TNT Sports Basico
@@ -75,22 +75,25 @@ http://190.7.19.197:232/play/a037/index.m3u8
 http://181.209.125.237:9000/play/a058/index.m3u8
 #EXTINF:-1 tvg-id="0431" tvg-name="DSports • América Latina" tvg-logo="https://i.imgur.com/CyZ8dS9.png",DirecTV Sports
 #EXTGRP:DEPORTES
-http://8.243.126.131:8000/play/a05a/index.m3u8
+http://45.5.59.237:8000/play/a09o/index.m3u8
 #EXTINF:-1 tvg-id="0431" tvg-name="DSports • América Latina" tvg-logo="https://i.imgur.com/CyZ8dS9.png",DirecTV Sports (op. 2)
 #EXTGRP:DEPORTES
-http://187.102.208.209:8000/play/a09n/index.m3u8
+
 #EXTINF:-1 tvg-id="0431" tvg-name="DSports • América Latina" tvg-logo="https://i.imgur.com/CyZ8dS9.png",DirecTV Sports (op. 3)
 #EXTGRP:DEPORTES
-http://38.252.215.33:8000/play/a02a/index.m3u8
+
 #EXTINF:-1 tvg-id="0432" tvg-name="DSports 2 • América Latina" tvg-logo="https://i.imgur.com/HecxfZb.png",DirecTV Sports 2
 #EXTGRP:DEPORTES
-http://187.102.208.209:8000/play/a0bq/index.m3u8
+http://45.5.59.237:8000/play/a066/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DSports Plus • América Latina" tvg-logo="https://i.imgur.com/jf3LbKl.png",DirecTV Sports +
 #EXTGRP:DEPORTES
-http://217.26.190.76:8888/play/a0jb/index.m3u8
+http://45.5.59.237:8000/play/a011/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/awdLJ3h.png",L1 MAX
 #EXTGRP:DEPORTES
-http://187.102.208.209:8000/play/a0b5/index.m3u8
+http://45.5.59.237:8000/play/a07e/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/awdLJ3h.png",L1
+#EXTGRP:DEPORTES
+45.5.59.237:8000/play/a07s/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sky Sports LaLiga" tvg-logo="https://i.imgur.com/cnRlKeF.png",Sky Sports LaLiga
 #EXTGRP:DEPORTES
 http://190.92.10.66:4000/play/a001/index.m3u8
@@ -127,7 +130,7 @@ https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbX
 
 #EXTINF:-1 tvg-id="0302" tvg-name="ETC TV" tvg-logo="https://i.imgur.com/AzjSZkc.png",ETC TV 
 #EXTGRP:NACIONALES
-http://181.119.93.83:8000/play/a217/index.m3u8
+http://45.5.59.237:8000/play/a0ah/index.m3u8
 #EXTINF:-1 tvg-id="0302" tvg-name="ETC TV" tvg-logo="https://i.imgur.com/AzjSZkc.png",ETC TV 
 #EXTGRP:NACIONALES
 http://45.4.3.177:9999/play/a0ge
@@ -136,34 +139,25 @@ http://45.4.3.177:9999/play/a0ge
 http://45.4.3.177:9999/play/a0gz
 #EXTINF:-1 tvg-id="0106" tvg-name="Chilevisión" tvg-logo="https://i.imgur.com/PRijvR0.png",Chilevision
 #EXTGRP:NACIONALES
-http://103.23.62.238:8000/play/a04o
-#EXTINF:-1 tvg-id="0106" tvg-name="Chilevisión" tvg-logo="https://i.imgur.com/PRijvR0.png",Chilevision (2)
-#EXTGRP:NACIONALES
-http://187.102.208.209:8000/play/a04m/index.m3u8
+http://45.5.59.237:8000/play/a0sa/index.m3u8
 #EXTINF:-1 tvg-id="0104" tvg-name="TVN.cl" tvg-logo="https://i.imgur.com/3FKZHL4.png",TVN
 #EXTGRP:NACIONALES
-http://138.121.15.230:9002/TVN/index.m3u8
-#EXTINF:-1 tvg-id="0104" tvg-name="TVN.cl" tvg-logo="https://i.imgur.com/3FKZHL4.png",TVN (2)
-#EXTGRP:NACIONALES
-http://187.102.208.209:8000/play/a04l/index.m3u8
+http://45.5.59.237:8000/play/a02r/index.m3u8
 #EXTINF:-1 tvg-id="0117" tvg-logo="https://i.imgur.com/9LEiQPJ.png",TVN3
 #EXTGRP:NACIONALES
 https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
 #EXTINF:-1 tvg-id="0109" tvg-name="Mega2.cl" tvg-logo="https://i.imgur.com/GUlMQn4.png",Mega 2
 #EXTGRP:NACIONALES
-http://38.225.116.4:22000/play/a00u/index.m3u8
+http://45.5.59.237:8000/play/a0cn/index.m3u8
 #EXTINF:-1 tvg-id="0105" tvg-name="Mega.cl" tvg-logo="https://i.imgur.com/RlZfR84.png",Mega
 #EXTGRP:NACIONALES
 https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="0105" tvg-name="Mega.cl" tvg-logo="https://i.imgur.com/RlZfR84.png",Mega (VTR)
 #EXTGRP:NACIONALES
 http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
-#EXTINF:-1 tvg-id="0107" tvg-name="Canal13.cl" tvg-logo="https://i.imgur.com/zx4Vjpq.png",Canal 13 (Movistar)
-#EXTGRP:NACIONALES
-http://187.102.208.209:8000/play/a099/index.m3u8
 #EXTINF:-1 tvg-id="0107" tvg-name="Canal13.cl" tvg-logo="https://i.imgur.com/zx4Vjpq.png",Canal 13
 #EXTGRP:NACIONALES
-https://dai.google.com/linear/hls/pa/event/bFL1IVq9RNGlWQaqgiFuNw/stream/9f8c1499-d4d8-469f-903a-eca36dc741b4:SCL2/variant/ed68044fabc13545b407e1c2beeee886/bandwidth/1623600.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="13i.cl" tvg-logo="https://i.imgur.com/B3mEwYf.png",Canal 13 Internacional
 #EXTGRP:NACIONALES
 https://redirector.dps.live/hls/13intav/playlist.m3u8
@@ -193,7 +187,7 @@ https://v2.tustreaming.cl/chilechannel/index.m3u8
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 #EXTINF:-1 tvg-id="0102" tvg-name="LaRed.cl" tvg-logo="https://i.imgur.com/nJOVM6e.png",La Red
 #EXTGRP:NACIONALES
-https://ds5i0a12qngha.cloudfront.net/ts:abr.m3u8
+http://45.5.59.237:8000/play/a02v/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="NTV.cl" tvg-logo="https://i.imgur.com/NnkSyta.png",NTV
 #EXTGRP:NACIONALES
 http://38.7.195.45:8000/play/a012
