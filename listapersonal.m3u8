@@ -7,6 +7,9 @@ https://streaming.magentamusik.de/vod/WW/WOA2026_InFlames/hd/9000/index.m3u8
 #EXTGRP:METAL
 https://streaming.magentamusik.de/vod/WW/WOA2026_Nevermore/hd/9000/index.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="",Chiba vs Kashima
+#EXTGRP:DEPORTES
+https://liveagent.winpowerdata.com.cn/live/487380317522688.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Teleamazonas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png",Teleamazonas
 #EXTGRP:DEPORTES
 http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
